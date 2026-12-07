@@ -1,4 +1,4 @@
-# EX01 Developing a Simple Webserver
+<img width="1920" height="865" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/adae5218-5dab-41ca-96fb-afaf11ee0cae" /># EX01 Developing a Simple Webserver
 ## Date:
 
 ## AIM:
@@ -37,9 +37,28 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
 
+from http.server import HTTPServer, SimpleHTTPRequestHandler
+
+HOST = "127.0.0.1"
+PORT = 8000
+
+class MyHandler(SimpleHTTPRequestHandler):
+    pass
+
+server = HTTPServer((HOST, PORT), MyHandler)
+
+print("Simple Webserver Started Successfully!")
+print("Server Address: http://127.0.0.1:8000")
+
+try:
+    server.serve_forever()
+except KeyboardInterrupt:
+    print("\nServer Stopped")
+    server.server_close()
 
 ## OUTPUT:
 
+<img width="1920" height="865" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/32adba6d-b0d2-419e-bf36-66f0a592983c" />
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
