@@ -1,47 +1,115 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple Webserver</title>
+    <title>TCP/IP Protocol Suite</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .student {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        tr:hover {
+            background-color: #e0f0ff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Simple Webserver</h1>
+    <h1>TCP/IP Protocol Suite</h1>
 
-    <h2>TCP/IP Protocol Suite</h2>
+    <div class="student">
+        <h2>Student Details</h2>
 
-    <h3>Application Layer</h3>
-    <ul>
-        <li>HTTP</li>
-        <li>HTTPS</li>
-        <li>FTP</li>
-        <li>SMTP</li>
-        <li>DNS</li
-    </ul>
+        <p><b>Name:</b> Bhavadharani K</p>
 
-    <h3>Transport Layer</h3>
-    <ul>
-        <li>TCP</li>
-        <li>UDP</li>
-    </ul>
+        <p><b>Register Number:</b> 26015914 </p>
+    </div>
 
-    <h3>Internet Layer</h3>
-    <ul>
-        <li>IP</li>
-        <li>ICMP</li>
-        <li>ARP</li>
-    </ul>
+    <h2>Protocols in TCP/IP Protocol Suite</h2>
 
-    <h3>Network Access Layer</h3>
-    <ul>
-        <li>Ethernet</li>
-        <li>Wi-Fi</li>
-    </ul>
+    <table>
+        <tr>
+            <th>S.No</th>
+            <th>Layer</th>
+            <th>Protocols</th>
+            <th>Functions</th>
+        </tr>
 
-    <hr>
+        <tr>
+            <td>1</td>
+            <td>Application Layer</td>
+            <td>HTTP, HTTPS, FTP, SMTP, DNS, DHCP, SSH</td>
+            <td>Provides network services to applications.</td>
+        </tr>
 
-    <h3>Student Details</h3>
-    <p>Name: Bhavadharani K</p>
-    <p>Register Number: 26015914</p>
+        <tr>
+            <td>2</td>
+            <td>Transport Layer</td>
+            <td>TCP, UDP</td>
+            <td>Provides end-to-end communication.</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Internet Layer</td>
+            <td>IP, ICMP, IGMP</td>
+            <td>Handles addressing and packet routing.</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Network Access Layer</td>
+            <td>Ethernet, Wi-Fi, PPP, ARP</td>
+            <td>Handles data transmission over networks.</td>
+        </tr>
+
+    </table>
+
+    <footer>
+        <p>Developed using Python Simple Webserver</p>
+        <p>127.0.0.1:8000</p>
+    </footer>
 
 </body>
 </html>
