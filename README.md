@@ -1,11 +1,11 @@
-# EX.NO: 01 Developing a Simple Webserver
-## Date: 16-10-2026
+# EX01 Developing a Simple Webserver
+## Date:
 
 ## AIM:
-To develop a simple webserver to serve html pages and display the list of protocols in TCP/IP Protocol Suite.
+To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
 
 ## DESIGN STEPS:
-### Step 1:
+### Step 1: 
 HTML content creation.
 
 ### Step 2:
@@ -33,29 +33,13 @@ Serve the HTML pages.
 Start the server script and check for errors.
 
 ### Step 10:
-Open a browser and navigate to http://127.0.0.1:8000.
+Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 ## PROGRAM:
-```python
-from http.server import HTTPServer, SimpleHTTPRequestHandler
 
-HOST = "127.0.0.1"
-PORT = 8000
-
-class CustomHandler(SimpleHTTPRequestHandler):
-    pass
-
-server = HTTPServer((HOST, PORT), CustomHandler)
-
-print(f"Server running at http://{HOST}:{PORT}")
-server.serve_forever()
-```
 
 ## OUTPUT:
 
-<img width="1566" height="1010" alt="Output" src="https://github.com/user-attachments/assets/f68e50d7-0e4c-4d2a-995a-f8a172c5dc29" />
-
-The web page is displayed successfully in the browser at http://127.0.0.1:8000.
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
