@@ -1,4 +1,4 @@
-<img width="1920" height="865" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/adae5218-5dab-41ca-96fb-afaf11ee0cae" /># EX01 Developing a Simple Webserver
+# EX01 Developing a Simple Webserver
 ## Date:
 
 ## AIM:
